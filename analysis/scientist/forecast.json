@@ -1,0 +1,402 @@
+{
+  "method": "historical median",
+  "backtest": {
+    "metric": "MAPE",
+    "value": 33.009,
+    "test_period": "2021-12..2022-07",
+    "baseline": "seasonal naive",
+    "baseline_value": 38.6893,
+    "candidates": [
+      {
+        "name": "historical median",
+        "mape": 33.009
+      },
+      {
+        "name": "historical mean",
+        "mape": 34.8679
+      },
+      {
+        "name": "ETS (A,N,N) / simple exp. smoothing",
+        "mape": 34.8679
+      },
+      {
+        "name": "moving average (12 mo)",
+        "mape": 36.8256
+      },
+      {
+        "name": "seasonal naive",
+        "mape": 38.6893
+      },
+      {
+        "name": "ETS (A,Ad,N) / damped Holt",
+        "mape": 40.453
+      },
+      {
+        "name": "linear trend regression",
+        "mape": 41.1645
+      },
+      {
+        "name": "moving average (6 mo)",
+        "mape": 43.8468
+      },
+      {
+        "name": "ETS (A,N,A) / Holt-Winters seasonal",
+        "mape": 47.312
+      },
+      {
+        "name": "moving average (3 mo)",
+        "mape": 78.9029
+      },
+      {
+        "name": "naive (last month)",
+        "mape": 86.135
+      }
+    ]
+  },
+  "series": [
+    {
+      "month": "2019-01",
+      "actual": 828.985,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-02",
+      "actual": 987.405,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-03",
+      "actual": 1021.14,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-04",
+      "actual": 1680.75,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-05",
+      "actual": 398.565,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-06",
+      "actual": 1384.68,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-07",
+      "actual": 1004.135,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-08",
+      "actual": 706.345,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-09",
+      "actual": 1277.02,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-10",
+      "actual": 884.97,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-11",
+      "actual": 823.385,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2019-12",
+      "actual": 1189.785,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-01",
+      "actual": 566.95,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-02",
+      "actual": 1798.34,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-03",
+      "actual": 914.79,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-04",
+      "actual": 761.81,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-05",
+      "actual": 939.355,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-06",
+      "actual": 1438.44,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-07",
+      "actual": 1308.945,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-08",
+      "actual": 300.4,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-09",
+      "actual": 713.05,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-10",
+      "actual": 1514.705,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-11",
+      "actual": 1108.865,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2020-12",
+      "actual": 751.895,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-01",
+      "actual": 837.685,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-02",
+      "actual": 958.83,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-03",
+      "actual": 1544.64,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-04",
+      "actual": 1005.585,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-05",
+      "actual": 907.69,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-06",
+      "actual": 864.53,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-07",
+      "actual": 763.105,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-08",
+      "actual": 1075.91,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-09",
+      "actual": 1643.575,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-10",
+      "actual": 1400.4,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-11",
+      "actual": 1616.18,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2021-12",
+      "actual": 1147.98,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-01",
+      "actual": 1269.415,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-02",
+      "actual": 393.63,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-03",
+      "actual": 1315.205,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-04",
+      "actual": 776.45,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-05",
+      "actual": 1002.37,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-06",
+      "actual": 1155.39,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-07",
+      "actual": 906.73,
+      "forecast": null,
+      "lo": null,
+      "hi": null
+    },
+    {
+      "month": "2022-09",
+      "actual": null,
+      "forecast": 1002.37,
+      "lo": 752.04,
+      "hi": 1597.9175
+    },
+    {
+      "month": "2022-10",
+      "actual": null,
+      "forecast": 1002.37,
+      "lo": 752.04,
+      "hi": 1597.9175
+    },
+    {
+      "month": "2022-11",
+      "actual": null,
+      "forecast": 1002.37,
+      "lo": 752.04,
+      "hi": 1597.9175
+    },
+    {
+      "month": "2022-12",
+      "actual": null,
+      "forecast": 1002.37,
+      "lo": 752.04,
+      "hi": 1597.9175
+    },
+    {
+      "month": "2023-01",
+      "actual": null,
+      "forecast": 1002.37,
+      "lo": 752.04,
+      "hi": 1597.9175
+    },
+    {
+      "month": "2023-02",
+      "actual": null,
+      "forecast": 1002.37,
+      "lo": 752.04,
+      "hi": 1597.9175
+    }
+  ],
+  "note": "Monthly sales show no significant trend or seasonality, so the forecast is a flat level estimate of about $1,002/month with a wide 80% band ($752\u2013$1,598); partial Aug-2022 is left out of history and forecast."
+}

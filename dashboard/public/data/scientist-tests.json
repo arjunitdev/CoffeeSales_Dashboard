@@ -1,0 +1,67 @@
+{
+  "trend": {
+    "slope_per_month": 2.0273,
+    "p_value": 0.6469
+  },
+  "seasonality": {
+    "test": "Kruskal-Wallis on monthly sales grouped by calendar month",
+    "p_value": 0.6096
+  },
+  "loyalty": {
+    "customers_yes": 443,
+    "customers_no": 470,
+    "sales_per_customer_yes": 47.2186,
+    "sales_per_customer_no": 51.5243,
+    "aov_yes": 45.0816,
+    "aov_no": 49.1205,
+    "repeat_rate_yes": 0.0293,
+    "repeat_rate_no": 0.0255,
+    "test": "Mann-Whitney U, sales per customer (two-sided)",
+    "p_value": 0.0522
+  },
+  "repeat_rate": 0.0274,
+  "economics": [
+    {
+      "coffee": "Liberica",
+      "margin": 0.13,
+      "sales": 12054.075,
+      "profit": 1567.0297
+    },
+    {
+      "coffee": "Excelsa",
+      "margin": 0.11,
+      "sales": 12306.44,
+      "profit": 1353.7084
+    },
+    {
+      "coffee": "Arabica",
+      "margin": 0.09,
+      "sales": 11768.495,
+      "profit": 1059.1645
+    },
+    {
+      "coffee": "Robusta",
+      "margin": 0.06,
+      "sales": 9005.245,
+      "profit": 540.3147
+    }
+  ],
+  "price_per_100g_by_size": [
+    {
+      "size_kg": 0.2,
+      "avg_price_per_100g": 1.8637
+    },
+    {
+      "size_kg": 0.5,
+      "avg_price_per_100g": 1.491
+    },
+    {
+      "size_kg": 1.0,
+      "avg_price_per_100g": 1.2425
+    },
+    {
+      "size_kg": 2.5,
+      "avg_price_per_100g": 1.1431
+    }
+  ]
+}
