@@ -1,0 +1,71 @@
+{
+  "years": [
+    {
+      "year": 2019,
+      "partial": false,
+      "sales": 12187.165,
+      "profit": 1229.5622,
+      "margin": 0.1009,
+      "orders": 245,
+      "customers": 242,
+      "units": 914,
+      "kg": 966.2,
+      "aov": 49.7435,
+      "sales_yoy": null
+    },
+    {
+      "year": 2020,
+      "partial": false,
+      "sales": 12117.545,
+      "profit": 1193.2275,
+      "margin": 0.0985,
+      "orders": 257,
+      "customers": 249,
+      "units": 951,
+      "kg": 988.7,
+      "aov": 47.15,
+      "sales_yoy": -0.0057
+    },
+    {
+      "year": 2021,
+      "partial": false,
+      "sales": 13766.11,
+      "profit": 1389.3862,
+      "margin": 0.1009,
+      "orders": 297,
+      "customers": 292,
+      "units": 1143,
+      "kg": 1102.8,
+      "aov": 46.3505,
+      "sales_yoy": 0.136
+    },
+    {
+      "year": 2022,
+      "partial": true,
+      "sales": 7063.435,
+      "profit": 708.0416,
+      "margin": 0.1002,
+      "orders": 158,
+      "customers": 154,
+      "units": 543,
+      "kg": 569.7,
+      "aov": 44.7053,
+      "sales_yoy": null
+    }
+  ],
+  "totals": {
+    "sales": 45134.255,
+    "profit": 4520.2174,
+    "margin": 0.1002,
+    "orders": 957,
+    "customers": 913,
+    "units": 3551,
+    "kg": 3627.4,
+    "aov": 47.1622
+  },
+  "lfl_2022_vs_2021_jan_jul": {
+    "sales_2021": 6882.065,
+    "sales_2022": 6819.19,
+    "change": -0.0091
+  }
+}

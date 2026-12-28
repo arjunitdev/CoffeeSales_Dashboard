@@ -1,0 +1,241 @@
+{
+  "coffee": [
+    {
+      "name": "Excelsa",
+      "sales": 12306.44,
+      "profit": 1353.7084,
+      "margin": 0.11,
+      "sales_share": 0.2727
+    },
+    {
+      "name": "Liberica",
+      "sales": 12054.075,
+      "profit": 1567.0297,
+      "margin": 0.13,
+      "sales_share": 0.2671
+    },
+    {
+      "name": "Arabica",
+      "sales": 11768.495,
+      "profit": 1059.1645,
+      "margin": 0.09,
+      "sales_share": 0.2607
+    },
+    {
+      "name": "Robusta",
+      "sales": 9005.245,
+      "profit": 540.3147,
+      "margin": 0.06,
+      "sales_share": 0.1995
+    }
+  ],
+  "roast": [
+    {
+      "name": "Light",
+      "sales": 17354.465,
+      "profit": 1727.7042,
+      "margin": 0.0996,
+      "sales_share": 0.3845
+    },
+    {
+      "name": "Medium",
+      "sales": 14600.475,
+      "profit": 1452.2221,
+      "margin": 0.0995,
+      "sales_share": 0.3235
+    },
+    {
+      "name": "Dark",
+      "sales": 13179.315,
+      "profit": 1340.2912,
+      "margin": 0.1017,
+      "sales_share": 0.292
+    }
+  ],
+  "size": [
+    {
+      "name": "2.5 kg",
+      "sales": 23785.565,
+      "profit": 2368.5619,
+      "margin": 0.0996,
+      "sales_share": 0.527
+    },
+    {
+      "name": "1 kg",
+      "sales": 11010.75,
+      "profit": 1108.3475,
+      "margin": 0.1007,
+      "sales_share": 0.244
+    },
+    {
+      "name": "0.5 kg",
+      "sales": 7029.99,
+      "profit": 712.3974,
+      "margin": 0.1013,
+      "sales_share": 0.1558
+    },
+    {
+      "name": "0.2 kg",
+      "sales": 3307.95,
+      "profit": 330.9107,
+      "margin": 0.1,
+      "sales_share": 0.0733
+    }
+  ],
+  "country": [
+    {
+      "name": "United States",
+      "sales": 35638.885,
+      "profit": 3564.4631,
+      "margin": 0.1,
+      "sales_share": 0.7896,
+      "customers": 712,
+      "sales_per_customer": 50.0546,
+      "aov": 47.9662
+    },
+    {
+      "name": "Ireland",
+      "sales": 6696.865,
+      "profit": 670.9495,
+      "margin": 0.1002,
+      "sales_share": 0.1484,
+      "customers": 138,
+      "sales_per_customer": 48.528,
+      "aov": 45.8689
+    },
+    {
+      "name": "United Kingdom",
+      "sales": 2798.505,
+      "profit": 284.8048,
+      "margin": 0.1018,
+      "sales_share": 0.062,
+      "customers": 63,
+      "sales_per_customer": 44.4207,
+      "aov": 41.1545
+    }
+  ],
+  "matrix": [
+    {
+      "coffee": "Arabica",
+      "roast": "Dark",
+      "sales": 3047.685
+    },
+    {
+      "coffee": "Arabica",
+      "roast": "Light",
+      "sales": 4232.06
+    },
+    {
+      "coffee": "Arabica",
+      "roast": "Medium",
+      "sales": 4488.75
+    },
+    {
+      "coffee": "Excelsa",
+      "roast": "Dark",
+      "sales": 3427.515
+    },
+    {
+      "coffee": "Excelsa",
+      "roast": "Light",
+      "sales": 4796.55
+    },
+    {
+      "coffee": "Excelsa",
+      "roast": "Medium",
+      "sales": 4082.375
+    },
+    {
+      "coffee": "Liberica",
+      "roast": "Dark",
+      "sales": 4096.085
+    },
+    {
+      "coffee": "Liberica",
+      "roast": "Light",
+      "sales": 4566.385
+    },
+    {
+      "coffee": "Liberica",
+      "roast": "Medium",
+      "sales": 3391.605
+    },
+    {
+      "coffee": "Robusta",
+      "roast": "Dark",
+      "sales": 2608.03
+    },
+    {
+      "coffee": "Robusta",
+      "roast": "Light",
+      "sales": 3759.47
+    },
+    {
+      "coffee": "Robusta",
+      "roast": "Medium",
+      "sales": 2637.745
+    }
+  ],
+  "top_customers": [
+    {
+      "name": "Allis Wilmore",
+      "country": "United States",
+      "sales": 317.07,
+      "share": 0.007
+    },
+    {
+      "name": "Brenn Dundredge",
+      "country": "United States",
+      "sales": 307.045,
+      "share": 0.0068
+    },
+    {
+      "name": "Terri Farra",
+      "country": "United States",
+      "sales": 289.11,
+      "share": 0.0064
+    },
+    {
+      "name": "Nealson Cuttler",
+      "country": "United States",
+      "sales": 281.675,
+      "share": 0.0062
+    },
+    {
+      "name": "Don Flintiff",
+      "country": "United Kingdom",
+      "sales": 278.01,
+      "share": 0.0062
+    },
+    {
+      "name": "Derick Snow",
+      "country": "United States",
+      "sales": 251.125,
+      "share": 0.0056
+    },
+    {
+      "name": "Brice Romera",
+      "country": "Ireland",
+      "sales": 246.21,
+      "share": 0.0055
+    },
+    {
+      "name": "Alexa Sizey",
+      "country": "United States",
+      "sales": 218.73,
+      "share": 0.0048
+    },
+    {
+      "name": "Ailey Brash",
+      "country": "United States",
+      "sales": 206.6,
+      "share": 0.0046
+    },
+    {
+      "name": "Nanny Lush",
+      "country": "Ireland",
+      "sales": 204.93,
+      "share": 0.0045
+    }
+  ]
+}
