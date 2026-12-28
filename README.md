@@ -4,6 +4,8 @@ Interactive analytics for an online coffee-bean seller: **1,000 order lines · 9
 
 A rebuild of my original Excel dashboard as a static web app, with a reproducible Python analysis, statistical tests and a backtested forecast. The workbook and source data are kept in [`original/`](original/).
 
+**Live dashboard:** https://arjunitdev.github.io/CoffeeSales_Dashboard/
+
 ![Share of sales vs share of profit by bean](docs/bean-economics.png)
 
 ## Key insights
